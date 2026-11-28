@@ -1,0 +1,56 @@
+/* Container styling */
+.footer-container {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 2rem 1rem;
+  width: 100%;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Main layout wrapper */
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Allows items to wrap on small screens */
+  gap: 1.5rem;
+}
+
+/* Individual link styling */
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #cccccc; /* Subtle grey on hover */
+}
+
+/* Credit and copyright text */
+.footer-info p, 
+.footer-credits {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Responsive adjustments for mobile */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .footer-links {
+    justify-content: center;
+  }
+}
