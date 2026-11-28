@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
 import { Header } from '../components/Header';
 import { useParams } from 'react-router';
-import Footer from '../components/footer';
+import Footer from '../components/Footer';
 
 export function TrackingPage({ cart }) {
 

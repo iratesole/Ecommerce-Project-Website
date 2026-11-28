@@ -1,6 +1,6 @@
 import { Header } from "../components/Header";
 import './NotFoundPage.css';
-import Footer from "../components/footer";
+import Footer from "../components/Footer";
 
 export function NotFoundPage({cart}) {
     return (
@@ -13,6 +13,7 @@ export function NotFoundPage({cart}) {
           <div className="not-found-message">
             Page Not Found
           </div>
+           <Footer/>
         </>
     );
 }

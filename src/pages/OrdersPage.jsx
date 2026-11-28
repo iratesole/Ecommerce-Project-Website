@@ -3,7 +3,7 @@ import { Header } from '../components/Header';
 import axios from 'axios';
 import { useState, useEffect } from 'react';
 import { OrderGrid } from './OrderGrid';
-import Footer from '../components/footer';
+import Footer from '../components/Footer';
 
 export function OrdersPage({ cart }) {
     const [orders, setOrders]  = useState([]);

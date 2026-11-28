@@ -5,7 +5,7 @@ import { useState, useEffect } from 'react';
 import { CheckoutHeader } from './CheckoutHeader';
 import { CheckoutOrderSummary } from './CheckoutOrderSummary';
 import { PaymentSummary } from './PaymentSummary';
-import Footer from '../../components/footer';
+import Footer from '../../components/Footer';
 
 export function CheckOutPage({ cart, loadCart }) {
     const [deliveryOptions, setDeliveryOptions] = useState([]);
