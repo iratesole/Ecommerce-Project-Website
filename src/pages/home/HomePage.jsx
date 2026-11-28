@@ -4,7 +4,7 @@ import { Header } from '../../components/Header';
 import './HomePage.css'
 import { ProductsGrid } from './ProductsGrid';
 import { useSearchParams } from 'react-router';
-import Footer from '../../components/footer';
+import Footer from '../../components/Footer';
 
 export function HomePage({ cart, loadCart}) {
     const [products, setProducts] = useState([]);
