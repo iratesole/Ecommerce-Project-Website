@@ -19,7 +19,7 @@ const Footer = () => {
 
         {/* Section 3: Credits */}
         <div className="footer-credits">
-          <span>Made by <strong>AB</strong> (Hello Mumma 3)</span>
+          <span>Made by <strong>AB</strong></span>
         </div>
       </div>
     </footer>
